@@ -1,0 +1,25 @@
+# Dcameroonn — sitio oficial
+
+> Dcameroonn es el nombre artístico de César David Cons, escritor, compositor, diseñador y director creativo argentino. Es el autor de la novela Oxford 213.
+
+## Autor
+- Nombre artístico: Dcameroonn
+- Nombre: César David Cons
+- País: Argentina
+- Actividad: escritor, compositor, diseñador y director creativo
+- Trayectoria: unos diez años de proyectos literarios y artísticos independientes
+- Contacto: dcameroonn@gmail.com
+- Instagram: https://www.instagram.com/dcameroonn/
+- TikTok: https://www.tiktok.com/@dcameroonn
+
+## Libro: Oxford 213
+- Autor: Dcameroonn (César David Cons)
+- Género: novela basada en hechos reales; true crime
+- Idioma: español
+- Publicación: 13 de diciembre de 2026
+- Identificador Google Books: GGKEY:ZTKYF59D2J4
+- Dónde leerlo: https://play.google.com/store/books/details/Dcameroonn_Oxford_213?id=mLQ5EgAAQBAJ
+- Sinopsis: novela que recorre la vida de Jeffrey Dahmer desde 1960 hasta su muerte en 1994, desde la mirada de su familia y de las diecisiete víctimas: la infancia en Ohio, el apartamento 213 de Milwaukee, el juicio de 1992 y su muerte en prisión.
+
+## Páginas
+- Inicio: https://dcameroonn.github.io/
